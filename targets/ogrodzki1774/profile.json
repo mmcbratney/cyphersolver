@@ -551,6 +551,12 @@
    "kind": "verification",
    "what": "Independent audit of PR #1227 (a separate Claude Opus 5.5 session for Malcolm McBratney, read-only, 4 Dec 2026): the four R4 decodes, the judge counts and the pooled R4 control reproduce. Finding: fraction_read 1.0 was key coverage (1,595/1,595 non-null groups with a key value), not a read share, and no reading builds sentences; three of six judged pages are under 65% (s587L 90/141 = 63.8%, s584 218/352 = 61.9%, s582L 389/605 = 64.3%) beside three at or above it (s589L 367/495 = 74.1%, s587R 240/349 = 68.8%, s582R 195/289 = 67.5%). Applied: fraction_read set to 'unknown' with a note, class and documents 'read in part' -> 'not read', dates of the Dudout follow-up corrected from 5 to 4 Dec 2026.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Should-fix items of the PR #1227 audit (separate Claude session, 4 Dec 2026), notes and two unfrozen scripts only; no key, transcription, decode, judge verdict, figure or class changed. (S2) outcome.notes and NOTES.md Forking paths 9 say the stratified R4 control was chosen after three controls failed, with the unstratified rank 12 / 8 beside it. (S3) judge/r4/scripts/score.py and notlist.py now find judge/r4 from their own location (rerun from another directory: ledgers A-D identical, 240/349, 218/352, 389/605, 195/289); PRIOR_ART.md drops a local path; the seven frozen files that keep the working path are listed with their freezes and the files the paths mean, checked by md5. (S5) A Transcription doubts section: 34 '?' groups on the R4 pages (4 + 8 + 17 + 5) and 27 on the held-out pages (18 + 9), none settled on the image by a second reader; groups on s587L and s589L lines 1-6 were settled with the meaning in view; every transcription was made with the key known. (S6) The R2 and R4 tests are not in the 27 Nov 2026 tools/holdout format; their order rests on the stamps. Second audit M1: tx_s584_v2.txt also keeps '5 Dec' under the R5 freeze. Result partial: the doubts are counted, not settled."
   }
  ],
  "outcome": {
@@ -612,7 +618,7 @@
     "source": "PR #1227"
    }
   ],
-  "notes": "AI work, not checked by a person. Class 'not read' from 4 Dec 2026 (was 'read in part'): the independent audit of PR #1227 found that the class rested on fraction_read 1.0, which is key coverage, not a read share; fraction_read is now 'unknown'. fraction_coherent = blind judge R4 pooled 1042/1595 = 0.6533, a group share, not a word share. Per page, three of six judged pages fall under the 65% line (s587L 63.8%, s584 61.9%, s582L 64.3%) and three are at or above it (s589L 74.1%, s587R 68.8%, s582R 67.5%); of the four pre-registered R4 pages two pass and two fail. Forking paths disclosed in NOTES.md.",
+  "notes": "AI work, not checked by a person. Class 'not read' from 4 Dec 2026 (was 'read in part'): the independent audit of PR #1227 found that the class rested on fraction_read 1.0, which is key coverage, not a read share; fraction_read is now 'unknown'. fraction_coherent = blind judge R4 pooled 1042/1595 = 0.6533, a group share, not a word share. Per page, three of six judged pages fall under the 65% line (s587L 63.8%, s584 61.9%, s582L 64.3%) and three are at or above it (s589L 74.1%, s587R 68.8%, s582R 67.5%); of the four pre-registered R4 pages two pass and two fail. Forking paths disclosed in NOTES.md. The 'matched control' in verification is the R4 control (key shuffles stratified by band), pre-registered after three controls had failed on key shuffles (R1 scorer v1 rank 4,151 / 4,098; scorer v2 1,054 / 1,049; the pre-registered R1 word-coverage control 415 / 389); under unstratified key shuffles the pooled R4 rank is 12 / 8 (per page 65/47, 85/70, 11/8, 22/14). It shows the key beats shuffles that keep each band's values, not any shuffle of its values.",
   "first_break": "unpublished prior"
  }
 }
