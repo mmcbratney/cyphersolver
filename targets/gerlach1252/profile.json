@@ -1098,6 +1098,12 @@
    "kind": "verification",
    "what": "Independent audit of PR #1226 (a separate Claude Opus 5.5 session for Malcolm McBratney, read-only): key_v3 test and batch O count 800/832 reproduce; batch O 3 of 10 pages under 95% (175b 82/87, 176 90/97, 177 64/68) and 783/832 = 94.11% without the 17 words on the o-with-hook = k call, made in a non-blind check of failing words only. Decided by Malcolm McBratney: batch O held at read in part until a blind recheck of the k call; the 58 image crops (7,162,188 bytes) dropped from the PR and listed by SHA-256 and IIIF region in CROPS_REFERENCES.md; batch K second pass filed as it came out (843/911 = 92.54%, a fail).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Should-fix items of the first audit of PR #1226 and two points of the second audit (separate Claude sessions, 4 Dec 2026); no figure of record, frozen file or class changed, and every second-pass entry stays decoded, not read. (S5) key_v3 fresh-page test: the automatic classes of scripts/test_v3.py (fixed 51, better 4, broken 6 signs) give 4,549 + 51 - 6 = 4,594 of 4,702 = 97.70%, now beside the final 97.87%, which counts 4 'better' signs as fixed and 2 overrides read after the decode; rerun from the folder with relative paths, test10_changes.tsv identical. (S6) The test-draw stamp of 14:24:04 UTC was overwritten, so the stamps show draw and key frozen together at 14:29:44 UTC; 'drawn before the build' rests on the contributor's record, the draw being reproducible from seed 20261204. (M1) Batch L main figure is now the strict 912/955 = 95.50% (letters the hand left out counted as holes; pp.115 and 116 under 95%), with 919/955 = 96.23% as first filed (step of 2026-12-04 above). (S2) scripts/test_v3.py, pairs_only.py and scripts2/RUNBOOK.txt use paths relative to the folder; the six frozen scripts keep the working paths, mapped in NOTES.md and checked by md5. Second audit: the 58 crops stay in the branch history (commit 5bc27ca4) until a squash merge or a rebuilt branch, which is the owner's call. Result partial: M2 (two tables named key_v3) and the blind recheck of batch O remain open."
   }
  ],
  "outcome": {
