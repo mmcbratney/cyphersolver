@@ -29,11 +29,12 @@ clear copy, and the first readings of them. The readings are being finished: the
   the R rule (78.9% to 91.5%); five are VALIDATED and No 243 is SPLIT (measure.py 0.4403, below 0.50).
 - **The 37 despatches of 1792** (No 248, Nos 258-300 with gaps) are transcribed and decrypted. After the review marks
   of 4 Dec 2026 (every supplied ending bracketed and counted as a hole, every other unmarked change and dropped group
-  marked), their working readings give 1 - 3,978 / 17,553 = **0.773** of cipher words read (holes counted by
+  marked), their working readings give 1 - 4,012 / 17,553 = **0.771** of cipher words read, after 34 further marks from a second
+  audit (0.773 before them; holes counted by
   words, only sure words counted; it was 1 - 3,111 / 17,516 = 0.822 before the marks). This is a working figure: none
   reaches 95%, and all 37 (and the two attached pieces) are filed as `decoded, not read`, each with its working reading
   and English translation attached. An independent reading review (4 Dec 2026) grades all 39 pieces B and finds none
-  read; 35 of the 37 build fewer than 0.60 clean sentences
+  read; 34 of the 37 build fewer than 0.60 clean sentences (35 before the second audit's marks)
   (`docs/_check_reading.py`). The target's class is `not read` (key obtained; the text does not yet reach the bar).
 - No person has checked any passage against the images yet. Everything here is AI work.
 
@@ -122,7 +123,9 @@ transcription was frozen afterwards and the scorer rerun once on it; for set 2 a
   ZbPop 13 s377, 77/165 = 46.7% (a sense rule, no decipherment of the time); key v4 on ZbPop 13 s389, 86/194 = 44.3%, and
   s401, 64/150 = 42.7% (`tests/early_v1_to_v4/`). Key v6 was never tested.
 - **Order of freeze and measurement.** These tests ran on 3 Dec 2026, before this folder or any entry in the freeze registry
-  (#1023) existed, and not in the `tools/holdout` format. The order rests on RFC 3161 time-stamps (Sectigo and FreeTSA)
+  (#1023) existed, and not in the `tools/holdout` format, so they do not meet the README rule of 27 Nov 2026 ("Held-out
+  tests are frozen and published before they are measured") and are not to be presented as meeting it (audit of PR
+  #1237, S3; the v7 and v8 tests below are in that format). The order rests on RFC 3161 time-stamps (Sectigo and FreeTSA)
   and OpenTimestamps of each freeze and each result, all in `timestamps/` (index with manifest SHA-256 and times:
   `timestamps/INDEX.tsv`), and on the contributor's record. Sectigo times, 3 Dec 2026 UTC, manifest SHA-256 (first 16):
 
@@ -336,51 +339,53 @@ over cipher words only. Opening and closing groups are counted as holes. Clean s
 | piece | date | groups | S/P at v6.4 | cipher words | holes | read share | clean sentences | state |
 |---|---|---|---|---|---|---|---|---|
 | No 248 | Berlin, 4 Feb 1792 | 989 | 834/904=92.3% | 737 | 142 | 0.807 | 24/74 = 0.324 | `decoded, not read` |
-| Annex to No 249 | no date on the sheet; follows No 248 (4 Feb 1792) | 172 | 144/159=90.6% | 143 | 36 | 0.748 | 13/22 = 0.591 | `decoded, not read` |
-| No 258 | Berlin, 5 May 1792 | 509 | 433/475=91.2% | 400 | 93 | 0.767 | 14/45 = 0.311 | `decoded, not read` |
+| Annex to No 249 | no date on the sheet; follows No 248 (4 Feb 1792) | 172 | 144/159=90.6% | 143 | 38 | 0.734 | 13/22 = 0.591 | `decoded, not read` |
+| No 258 | Berlin, 5 May 1792 | 509 | 433/475=91.2% | 400 | 94 | 0.765 | 14/46 = 0.304 | `decoded, not read` |
 | No 259 | Berlin, 26 May 1792 | 838 | 702/778=90.2% | 661 | 141 | 0.787 | 25/70 = 0.357 | `decoded, not read` |
-| No 260 | Berlin, 2 Jun 1792 | 1291 | 1100/1190=92.4% | 952 | 189 | 0.801 | 31/87 = 0.356 | `decoded, not read` |
-| No 261 | Berlin, 5 Jun 1792 | 413 | 346/383=90.3% | 331 | 71 | 0.785 | 20/42 = 0.476 | `decoded, not read` |
-| No 262 | Berlin, 9 Jun 1792 | 698 | 594/652=91.1% | 528 | 125 | 0.763 | 19/59 = 0.322 | `decoded, not read` |
-| No 263 | Berlin, 16 Jun 1792 | 1001 | 860/933=92.2% | 786 | 159 | 0.798 | 25/80 = 0.312 | `decoded, not read` |
-| No 264 | Berlin, 19 Jun 1792 | 951 | 815/886=92.0% | 718 | 149 | 0.792 | 30/72 = 0.417 | `decoded, not read` |
-| No 265 | Berlin, 23 Jun 1792 | 424 | 364/390=93.3% | 335 | 70 | 0.791 | 27/44 = 0.614 | `decoded, not read` |
-| No 266 | Berlin, 30 Jun 1792 | 689 | 587/635=92.4% | 487 | 104 | 0.786 | 21/53 = 0.396 | `decoded, not read` |
-| No 267 | Berlin, 3 Jul 1792 | 302 | 262/283=92.6% | 234 | 41 | 0.825 | 15/31 = 0.484 | `decoded, not read` |
-| No 268 | Berlin, 7 Jul 1792 | 578 | 506/532=95.1% | 422 | 80 | 0.810 | 22/48 = 0.458 | `decoded, not read` |
-| No 269 | Berlin, 10 Jul 1792 | 435 | 384/407=94.3% | 313 | 67 | 0.786 | 13/36 = 0.361 | `decoded, not read` |
-| No 270 | Berlin, 14 Jul 1792 | 560 | 479/525=91.2% | 441 | 102 | 0.769 | 18/47 = 0.383 | `decoded, not read` |
+| No 260 | Berlin, 2 Jun 1792 | 1291 | 1100/1190=92.4% | 952 | 190 | 0.800 | 31/87 = 0.356 | `decoded, not read` |
+| No 261 | Berlin, 5 Jun 1792 | 413 | 346/383=90.3% | 331 | 74 | 0.776 | 20/42 = 0.476 | `decoded, not read` |
+| No 262 | Berlin, 9 Jun 1792 | 698 | 594/652=91.1% | 528 | 127 | 0.759 | 19/59 = 0.322 | `decoded, not read` |
+| No 263 | Berlin, 16 Jun 1792 | 1001 | 860/933=92.2% | 786 | 160 | 0.796 | 25/80 = 0.312 | `decoded, not read` |
+| No 264 | Berlin, 19 Jun 1792 | 951 | 815/886=92.0% | 718 | 150 | 0.791 | 30/72 = 0.417 | `decoded, not read` |
+| No 265 | Berlin, 23 Jun 1792 | 424 | 364/390=93.3% | 335 | 72 | 0.785 | 27/44 = 0.614 | `decoded, not read` |
+| No 266 | Berlin, 30 Jun 1792 | 689 | 587/635=92.4% | 487 | 106 | 0.782 | 20/53 = 0.377 | `decoded, not read` |
+| No 267 | Berlin, 3 Jul 1792 | 302 | 262/283=92.6% | 234 | 43 | 0.816 | 15/31 = 0.484 | `decoded, not read` |
+| No 268 | Berlin, 7 Jul 1792 | 578 | 506/532=95.1% | 422 | 82 | 0.806 | 22/48 = 0.458 | `decoded, not read` |
+| No 269 | Berlin, 10 Jul 1792 | 435 | 384/407=94.3% | 313 | 68 | 0.783 | 13/36 = 0.361 | `decoded, not read` |
+| No 270 | Berlin, 14 Jul 1792 | 560 | 479/525=91.2% | 441 | 105 | 0.762 | 18/47 = 0.383 | `decoded, not read` |
 | No 271 | Berlin, 17 Jul 1792 | 587 | 502/545=92.1% | 448 | 95 | 0.788 | 21/51 = 0.412 | `decoded, not read` |
-| No 272 | Berlin, 21 Jul 1792 | 635 | 564/593=95.1% | 487 | 79 | 0.838 | 31/54 = 0.574 | `decoded, not read` |
-| No 273 | Berlin, 24 Jul 1792 | 824 | 716/768=93.2% | 623 | 142 | 0.772 | 26/62 = 0.419 | `decoded, not read` |
-| No 274 | Berlin, 28 Jul 1792 | 746 | 638/688=92.7% | 597 | 120 | 0.799 | 24/63 = 0.381 | `decoded, not read` |
+| No 272 | Berlin, 21 Jul 1792 | 635 | 564/593=95.1% | 487 | 81 | 0.834 | 33/54 = 0.611 | `decoded, not read` |
+| No 273 | Berlin, 24 Jul 1792 | 824 | 716/768=93.2% | 623 | 144 | 0.769 | 27/63 = 0.429 | `decoded, not read` |
+| No 274 | Berlin, 28 Jul 1792 | 746 | 638/688=92.7% | 597 | 122 | 0.796 | 26/64 = 0.406 | `decoded, not read` |
 | No 275 | Berlin, 31 Jul 1792 | 575 | 473/529=89.4% | 439 | 98 | 0.777 | 18/50 = 0.360 | `decoded, not read` |
-| No 279 | Berlin, 14 Aug 1792 | 814 | 671/755=88.9% | 634 | 141 | 0.778 | 22/64 = 0.344 | `decoded, not read` |
+| No 279 | Berlin, 14 Aug 1792 | 814 | 671/755=88.9% | 634 | 142 | 0.776 | 22/64 = 0.344 | `decoded, not read` |
 | No 280 | Berlin, 18 Aug 1792 | 797 | 681/738=92.3% | 605 | 118 | 0.805 | 28/65 = 0.431 | `decoded, not read` |
 | No 282 | Berlin, 25 Aug 1792 | 68 | 61/65=93.8% | 52 | 8 | 0.846 | 11/16 = 0.688 | `decoded, not read` |
 | No 284 | Berlin, 4 Sep 1792 | 307 | 256/285=89.8% | 238 | 52 | 0.782 | 15/32 = 0.469 | `decoded, not read` |
 | No 285 | Berlin, 8 Sep 1792 | 377 | 303/353=85.8% | 309 | 85 | 0.725 | 13/35 = 0.371 | `decoded, not read` |
 | No 286 | Berlin, 11 Sep 1792 | 608 | 500/573=87.3% | 453 | 147 | 0.675 | 14/52 = 0.269 | `decoded, not read` |
-| No 288 | Berlin, 18 Sep 1792 | 525 | 440/495=88.9% | 385 | 87 | 0.774 | 19/46 = 0.413 | `decoded, not read` |
+| No 288 | Berlin, 18 Sep 1792 | 525 | 440/495=88.9% | 385 | 88 | 0.771 | 18/46 = 0.391 | `decoded, not read` |
 | No 289 | Berlin, 22 Sep 1792 | 546 | 457/514=88.9% | 438 | 114 | 0.740 | 19/49 = 0.388 | `decoded, not read` |
 | No 290 | Berlin, 2 Oct 1792 | 340 | 282/313=90.1% | 251 | 68 | 0.729 | 12/32 = 0.375 | `decoded, not read` |
 | No 291 | Berlin, 9 Oct 1792 | 1042 | 885/976=90.7% | 797 | 222 | 0.721 | 27/84 = 0.321 | `decoded, not read` |
 | No 292 | Berlin, 13 Oct 1792 | 332 | 268/305=87.9% | 244 | 67 | 0.725 | 13/34 = 0.382 | `decoded, not read` |
 | No 293 | Berlin, 23 Oct 1792 | 799 | 669/756=88.5% | 608 | 161 | 0.735 | 25/66 = 0.379 | `decoded, not read` |
-| No 294 | Berlin, 3 Nov 1792 | 400 | 326/373=87.4% | 274 | 92 | 0.664 | 17/38 = 0.447 | `decoded, not read` |
-| No 296 | Berlin, 24 Nov 1792 | 852 | 735/800=91.9% | 633 | 139 | 0.780 | 23/67 = 0.343 | `decoded, not read` |
-| No 297 | Berlin, 4 Dec 1792 | 375 | 324/351=92.3% | 283 | 71 | 0.749 | 17/37 = 0.459 | `decoded, not read` |
+| No 294 | Berlin, 3 Nov 1792 | 400 | 326/373=87.4% | 274 | 94 | 0.657 | 16/38 = 0.421 | `decoded, not read` |
+| No 296 | Berlin, 24 Nov 1792 | 852 | 735/800=91.9% | 633 | 140 | 0.779 | 23/67 = 0.343 | `decoded, not read` |
+| No 297 | Berlin, 4 Dec 1792 | 375 | 324/351=92.3% | 283 | 73 | 0.742 | 17/37 = 0.459 | `decoded, not read` |
 | 8 Dec 1792 (file 298a) | Berlin, 8 Dec 1792 | 1007 | 864/941=91.8% | 785 | 176 | 0.776 | 30/82 = 0.366 | `decoded, not read` |
 | No 298 (file 298b) | Berlin, 11 Dec 1792 | 508 | 436/475=91.8% | 383 | 87 | 0.773 | 20/47 = 0.426 | `decoded, not read` |
 | slip of 8 Dec (file 298slip) | no place, 8 Dec 1792 | 54 | 43/49=87.8% | 40 | 10 | 0.750 | 9/15 = 0.600 | `decoded, not read` |
 | No 300 | Berlin, 18 Dec 1792 | 307 | 242/282=85.8% | 242 | 76 | 0.686 | 17/37 = 0.459 | `decoded, not read` |
 
-37 despatches (the annex and the slip left out), after the review marks of 4 Dec 2026: words 737 + 400 + 661 + 952 + 331
-+ 528 + 786 + 718 + 335 + 487 + 234 + 422 + 313 + 441 + 448 + 487 + 623 + 597 + 439 + 634 + 605 + 52 + 238 + 309 + 453 +
-385 + 438 + 251 + 797 + 244 + 608 + 274 + 633 + 283 + 785 + 383 + 242 = 17,553; holes 142 + 93 + 141 + 189 + 71 + 125 +
-159 + 149 + 70 + 104 + 41 + 80 + 67 + 102 + 95 + 79 + 142 + 120 + 98 + 141 + 118 + 8 + 52 + 85 + 147 + 87 + 114 + 68 +
-222 + 67 + 161 + 92 + 139 + 71 + 176 + 87 + 76 = 3,978; read share 1 - 3,978 / 17,553 = 0.7734. All 39 pieces: 1 - 4,024
-/ 17,736 = 0.7731. Before the marks: 1 - 3,111 / 17,516 = 0.8224 (37) and 1 - 3,138 / 17,699 = 0.8227 (39).
+37 despatches (the annex and the slip left out), after the review marks of 4 Dec 2026 and the second audit's 34 further
+marks: words 737 + 400 + 661 + 952 + 331 + 528 + 786 + 718 + 335 + 487 + 234 + 422 + 313 + 441 + 448 + 487 + 623 + 597 +
+439 + 634 + 605 + 52 + 238 + 309 + 453 + 385 + 438 + 251 + 797 + 244 + 608 + 274 + 633 + 283 + 785 + 383 + 242 = 17,553;
+holes 142 + 94 + 141 + 190 + 74 + 127 + 160 + 150 + 72 + 106 + 43 + 82 + 68 + 105 + 95 + 81 + 144 + 122 + 98 + 142 + 118
++ 8 + 52 + 85 + 147 + 88 + 114 + 68 + 222 + 67 + 161 + 94 + 140 + 73 + 176 + 87 + 76 = 4,012; read share 1 - 4,012 /
+17,553 = 0.7714 (0.7734 = 1 - 3,978 / 17,553 before the 34 further marks of the second audit). All 39 pieces: 1 - 4,060
+/ 17,736 = 0.7711 (was 1 - 4,024 / 17,736 = 0.7731). Before the marks: 1 - 3,111 / 17,516 = 0.8224 (37) and 1 - 3,138 /
+17,699 = 0.8227 (39).
 
 - S/P coverage of word groups at v6.4: 19,559 of 21,446 = 91.2% (the 140 guess-based values count as valued in this
   figure). At v6.3: 19,187 of 21,676 = 88.5% (the v6.3 decoder counted written dashes as groups).
@@ -396,7 +401,7 @@ reading word by word against the v6.3 decryption it cites, Claude Fable graded t
 found that the readings changed the decryption without marking it, which README Conventions (16 Nov 2026) forbids.
 In the 37 despatches: 836 reading words not given by the decryption (500 supplied endings, 336 other: letters changed,
 supplied inside a word, cut from a key value or resting on a T value) and 37 decrypted groups left out. In the two
-attached pieces: 19 more words (8 endings). By decision of 4 Dec 2026 every one is now marked in
+attached pieces: 19 more words (8 endings). By decision of 4 Dec 2026 every change the review listed is now marked in
 `readings/No<n>.fr.md` and counted as a hole: a supplied ending in square brackets (`ordre[s]`), any other change as
 `[?word]`, a dropped group put back as `[?code value]`. One convention now runs through all 39 readings (Nos 279 onwards
 already bracketed endings; Nos 248 to 275 did not). The list is `readings/REVIEW_MARKS_4Dec2026.tsv` (one row per
@@ -416,6 +421,21 @@ working readings in `readings/working/` stay as frozen. No piece changes state.
   dropped groups (3,978); words 17,516 + 37 = 17,553. Read share 1 - 3,978 / 17,553 = 0.7734.
   The review's own figure, 1 - 3,986 / 17,554 = 0.773, counts the 6 words above as new holes and differs on Nos 279 and 291 by
   its own word counter; the figures here are the repository's counter (`v10_relabel.measure_text`).
+- **Second audit (4 Dec 2026).** A separate audit session aligned each marked reading letter by letter with its v6.3
+  decryption and found 36 more unmarked changes that the review had missed: 34 in the 37 despatches and 2 in the annex
+  to No 249. Most are a feminine `e` supplied inside a plural (`arriv- -s` read as `arrivées`) or an ending supplied before
+  a word that starts with the same letter (`donn- est` read as `donné est`); three rest on a T value (`il` in the annex,
+  `à` in `[?tout] à [?fait]` in Nos 261 and 262). All 36 are now marked the same way (20 endings bracketed, 16 as
+  `[?word]`; in the 37 despatches 19 and 15) and listed in `REVIEW_MARKS_4Dec2026.tsv` with a 7th column naming the
+  second audit. Per despatch: 258: 1, 260: 1, 261: 3, 262: 2, 263: 1, 264: 1, 265: 2, 266: 2, 267: 2, 268: 2, 269: 1,
+  270: 3, 272: 2, 273: 2, 274: 2, 279: 1, 288: 1, 294: 2, 296: 1, 297: 2 (sum 34). Re-measured: 1 - (3,978 + 34) / 17,553
+  = 1 - 4,012 / 17,553 = 0.771; the lowest piece, No 294, 1 - 94 / 274 = 0.657 (was 0.664), still over 0.65. No piece
+  changes state. "Every change is marked" holds for the changes the two passes listed; a third independent pass has not
+  been run. A 35th (No 298a `[?tout] à [?fait]`, a plain `a` after the T value) is probable but cannot be told by the
+  alignment, so it is not marked.
+- Not marked, the owner's call (second audit S2): 43 places where two or more letters are cut from a key value so that
+  it serves as a syllable (`assez ignor- -ation` read as `assignation`, `point son` as `poison`). Marking them would give
+  about 1 - 4,055 / 17,553 = 0.769, No 294 about 0.653.
 
 ## Transcription doubts
 
@@ -436,8 +456,8 @@ Open doubts:
 
 Every gap below is open; most have no outside blocker yet, which is why the target is in progress.
 
-- Holes in the 37 readings: 3,978 of 17,553 cipher words after the review marks of 4 Dec 2026 (per despatch in the table) - blocker: open-codes; T 929 and N 100 codes at v6.4, the 140 guess-based values, and readers' guesses still to settle.
-- Sentence quality and review: 35 of the 37 build fewer than 0.60 clean sentences after the review marks; the independent review of 4 Dec 2026 grades all 39 B and none read, and its `reading_review` entries are not yet recorded in `profile.json`, so all 37 stay `decoded, not read` - blocker: open-codes; the holes above.
+- Holes in the 37 readings: 4,012 of 17,553 cipher words after the review marks of 4 Dec 2026 and the second audit (per despatch in the table) - blocker: open-codes; T 929 and N 100 codes at v6.4, the 140 guess-based values, and readers' guesses still to settle.
+- Sentence quality and review: 34 of the 37 build fewer than 0.60 clean sentences after the review marks and the second audit's marks; the independent review of 4 Dec 2026 grades all 39 B and none read, and its `reading_review` entries are not yet recorded in `profile.json`, so all 37 stay `decoded, not read` - blocker: open-codes; the holes above.
 - 390 doubtful digits in the 1792 transcriptions, and 90 blind-reading differences - blocker: not-attempted; not yet checked on the image. The scans of the training pairs were deleted after their freezes (hashes and URLs in `IMAGES.md`), so they must be fetched again for any check.
 - Second transcriptions for 34 of the 37 despatches - blocker: not-attempted; not made.
 - The 140 guess-based values in key v6.4 - blocker: open-codes; untested outside six groups of No 301 (all six hit).
@@ -452,7 +472,7 @@ Every gap below is open; most have no outside blocker yet, which is why the targ
 - English translations - blocker: not-attempted; they mark guesses and unvalued groups but not T-valued words; the French file is the one measured.
 - Clear copies of 1790 to April 1792 not transcribed (79 unused despatch rows; 38 rows in the barred ranges, kept for a ciphertext-only test) - blocker: not-attempted.
 - Text in this code outside the 37 - blocker: not-attempted; ZbPop 13 s379-428 (Oct to Dec 1789, no clear copy known); ZbPop 21 for 1793-94 (no despatch inventory); missing numbers 276-278, 281, 283, 287, 295, 299 not located.
-- Decoder rules not yet applied - blocker: not-attempted; a lettered group with no key line of its own takes the bare number's value in the frozen decoders (note N3 says it should stay a gap); 1010 is Potocki as a surname and -cki in the signature (N11).
+- Decoder rules not yet applied - blocker: not-attempted; a lettered group with no key line of its own takes the bare number's value in the frozen decoders (note N3 says it should stay a gap); each value borrowed that way is a supplied value, so a hole, and the rule is to be fixed before any piece is moved to read (audit of PR #1237, S4); 1010 is Potocki as a surname and -cki in the signature (N11).
 - No human check - blocker: not-attempted; no passage has been checked against the images by a person; no blind sign check yet.
 - Prior art, Szachno (1937) - blocker: needs-physical-access; he solved 14 keys of the period, not itemised in print; AGAD and the Czartoryski Library were asked on 3 Dec 2026.
 - Build scripts in `scripts/frozen/` keep the working paths (prefix shown as `<workdir>/`) - blocker: not-attempted; they run from this folder only after the paths are mapped. The scorer and `scripts/decode.py` run from this folder as filed.
@@ -493,6 +513,13 @@ name (the working files named him wrongly; he is Bernard Zabłocki, minister-res
 working machine's path prefix, shown as `<workdir>/`, on 805 lines (plus one line of the run log rewritten in words);
 270 files carry one or more of these fixes. `python3 -I scripts/restore_frozen.py <file>` undoes them and checks the frozen SHA-256, so every file can be
 matched to its time-stamp manifest. Nothing else in a frozen file was edited.
+
+Line endings (added 4 Dec 2026, audit of PR #1237, M5): the frozen SHA-256 values are of the LF files. On a Git for
+Windows checkout with `core.autocrlf=true` (its default) every file is CRLF and `restore_frozen.py` reports MISMATCH for
+all 269 restorable files, although nothing was changed. Check on an LF checkout (`git clone -c core.autocrlf=false`, or `git archive` of
+the commit). The script now says so: on a MISMATCH file holding CRLF it also reports whether the LF bytes match. Tested
+4 Dec 2026 on an LF export of 746e01a0: 269 restore, 1 cannot (`record/RUN_LOG.md`, the note line), output identical to
+the script as filed; on the same 270 files turned to CRLF: 269 MISMATCH, each with "with CRLF turned to LF it matches".
 
 ## Folder map
 

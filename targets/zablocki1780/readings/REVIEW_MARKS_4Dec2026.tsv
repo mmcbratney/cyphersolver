@@ -1,3 +1,4 @@
+# 36 rows carry a 7th column "added 4 Dec 2026, second audit of PR #1237": unmarked changes that the second audit found and the first review had missed (34 in the 37 despatches, 2 in the annex to No 249), marked in the readings in the same way.
 # piece	kind	ref	token	word	how
 248	D	s315R01/5	respectueusement,	respectueusement	O
 248	D	s315R04/3	prescrite	prescrite	O
@@ -43,9 +44,11 @@
 249annex	D	s319R02/4	réponse	réponse	E:e
 249annex	D	s319R02/9	n'est	n	O
 249annex	D	s319R02/9	n'est	est	O
+249annex	D	s319R02/9	il	il	O	added 4 Dec 2026, second audit of PR #1237
 249annex	D	s319R02/10	effectivement	effectivement	O
 249annex	D	s319R02/13	service	service	E:ce
 249annex	D	s319R05/3	Heymann	Heymann	O
+249annex	D	s319R05/13	des	des	E:s	added 4 Dec 2026, second audit of PR #1237
 249annex	D	s319R05/14	dernières	dernières	E:es
 249annex	D	s319R07/4	aura	aura	E:a
 249annex	D	s319R07/14	fera	fera	E:a
@@ -80,6 +83,7 @@
 258	D	s335L23/5	François,	François	O
 258	D	s335L23/9	toute	toute	E:e
 258	G	s334R04/4	2732=d'
+258	D	s334R11/2	donné	donné	E:e	added 4 Dec 2026, second audit of PR #1237
 259	D	s336R03/9	sentiments	sentiments	E:s
 259	D	s336R06/2	non	non	O
 259	D	s336R06/5	moindre	moindre	O
@@ -165,6 +169,7 @@
 260	D	s340L14/4	Russe;	Russe	E:e
 260	D	s340L15/12	dois	dois	O
 260	D	s340L16/8	gracieuse	gracieuse	O
+260	D	s341R03/1	marque	marque	E:e	added 4 Dec 2026, second audit of PR #1237
 260	D	s341R04/1	sera	sera	E:a
 260	D	s341R04/5	relâchée.	relâchée	O
 260	D	s341R05/9	partie	partie	E:e
@@ -181,6 +186,7 @@
 261	D	s342R05/1	bonnes	bonnes	O
 261	D	s342R05/3	notions,	notions	E:s
 261	D	s342R07/7	Russie,	Russie	E:ie
+261	D	s342R07/12	exigée	exigée	E:e	added 4 Dec 2026, second audit of PR #1237
 261	D	s342R09/7	engagement	engagement	O
 261	D	s342R12/6	représenté,	représenté	E:e
 261	D	s342R13/8	résolution	résolution	O
@@ -198,6 +204,8 @@
 261	D	s343L13/6	venir	venir	E:ir
 261	D	s343L14/8	Zabłocki	Zabłocki	O
 261	G	s342R09/1	2270=-çu
+261	D	s342R16/5	Russe	Russe	E:e	added 4 Dec 2026, second audit of PR #1237
+261	D	s343L10/3	à	à	O	added 4 Dec 2026, second audit of PR #1237
 262	D	s346R01/5	aura	aura	E:a
 262	D	s346R02/10	faite	faite	E:e
 262	D	s346R04/1	arrivée	arrivée	E:ee
@@ -214,6 +222,7 @@
 262	D	s347L03/12	engagemens	engagemens	O
 262	D	s347L04/9	dois	dois	O
 262	D	s347L06/10	circonstance	circonstance	O
+262	D	s347L07/7	avancé	avancé	E:e	added 4 Dec 2026, second audit of PR #1237
 262	D	s347L08/2	première	première	E:e
 262	D	s347L08/3	carrière	carrière	E:e
 262	D	s347L09/9	différents	différents	E:s
@@ -230,6 +239,7 @@
 262	D	s347R08/2	sera	sera	O
 262	D	s348L09/4	sera	sera	E:a
 262	D	s348L09/6	tout	tout	O
+262	D	s348L09/6	à	à	O	added 4 Dec 2026, second audit of PR #1237
 262	D	s348L11/7	pouvoir	pouvoir	E:r
 262	D	s348L13/9	l'apparence,	apparence	O
 262	D	s348L15/1	trouver	trouver	E:r
@@ -295,9 +305,11 @@
 263	D	s352R07/8	paroît	paroît	E:t
 263	D	s352R07/10	toute	toute	E:e
 263	G	s350R13/8	1440=-te-
+263	D	s352R03/8	disposé	disposé	E:e	added 4 Dec 2026, second audit of PR #1237
 264	D	s353R01/7	ordres	ordres	E:s
 264	D	s353R01/12	Jabłonowski	Jabłonowski	O
 264	D	s353R02/8	communiqué	communiqué	E:que
+264	D	s353R02/13	menées	menées	O	added 4 Dec 2026, second audit of PR #1237
 264	D	s353R05/7	fond	fond	O
 264	D	s353R06/6	toute	toute	E:e
 264	D	s353R16/6	seulement	seulement	O
@@ -371,6 +383,9 @@
 265	D	s358L12/4	résolution,	résolution	O
 265	D	s358L13/6	François,	François	O
 265	G	s357R03/5	484=-né
+265	D	s358L12/14	aura	aura	E:a	added 4 Dec 2026, second audit of PR #1237
+265	D	s358L14/5	ménagée	ménagée	E:e	added 4 Dec 2026, second audit of PR #1237
+266	D	s359R01/17	jours	jours	O	added 4 Dec 2026, second audit of PR #1237
 266	D	s359R08/14	faite	faite	E:e
 266	D	s359R10/14	paroît	paroît	E:t
 266	D	s359R13/7	tout	tout	O
@@ -393,6 +408,7 @@
 266	G	s359R13/1	484=-né
 266	G	s360L04/1	2207=-bou-
 266	G	s360L04/2	1053=-r
+266	D	s360L12/3	réitérées	réitérées	O	added 4 Dec 2026, second audit of PR #1237
 266	G	s360R02/5	1435=-t-
 267	D	s361R01/9	mandée	mandée	E:e
 267	D	s361R01/10	dernièrement	dernièrement	O
@@ -401,8 +417,10 @@
 267	D	s361R11/10	Prussien;	Prussien	O
 267	D	s361R12/7	jours,	jours	E:s
 267	D	s361R12/10	suppose	suppose	E:e
+267	D	s361R14/13	confié,	confié	E:e	added 4 Dec 2026, second audit of PR #1237
 267	D	s362L01/1	Landgrave	Landgrave	O
 267	D	s362L01/13	arrivée	arrivée	E:ee
+267	D	s362L03/4	Princesses	Princesses	E:s	added 4 Dec 2026, second audit of PR #1237
 267	D	s362L03/9	trouvent	trouvent	O
 267	D	s362L05/12	premiers	premiers	E:s
 267	D	s362L05/13	régimens	régimens	O
@@ -411,6 +429,7 @@
 268	D	s363R07/3	désirs	désirs	E:s
 268	D	s363R08/6	d'autres	autres	E:s
 268	D	s363R08/7	propositions,	propositions	E:s
+268	D	s363R10/2	du	du	O	added 4 Dec 2026, second audit of PR #1237
 268	D	s363R10/7	Landgrave	Landgrave	O
 268	D	s363R13/11	représentations	représentations	O
 268	D	s363R14/12	insiste	insiste	E:e
@@ -438,10 +457,12 @@
 268	D	s364R02/14	ordres	ordres	E:s
 268	D	s364R03/12	donnés.	donnés	O
 268	D	s364R04/11	sera	sera	E:a
+268	D	s364R05/10	donna	donna	E:a	added 4 Dec 2026, second audit of PR #1237
 268	D	s364R06/4	semaines,	semaines	O
 269	D	s365R01/2	arrivé	arrivé	O
 269	D	s365R02/11	Jabłonowski	Jabłonowski	O
 269	D	s365R03/11	estafette	estafette	O
+269	D	s365R05/7	indiquée:	indiquée	E:e	added 4 Dec 2026, second audit of PR #1237
 269	D	s365R05/12	pris	pris	O
 269	D	s365R08/6	ordres	ordres	E:s
 269	D	s365R08/12	exécutés	exécutés	O
@@ -462,14 +483,17 @@
 270	D	s367R02/1	apportés	apportés	O
 270	D	s367R02/5	estafette,	estafette	O
 270	D	s367R02/12	lettres	lettres	E:s
+270	D	s367R03/5	arrivées	arrivées	O	added 4 Dec 2026, second audit of PR #1237
 270	D	s367R04/5	Jabłonowski	Jabłonowski	O
 270	D	s367R04/14	premiers,	premiers	E:s
+270	D	s367R05/5	expédiées	expédiées	O	added 4 Dec 2026, second audit of PR #1237
 270	D	s367R06/1	instructions,	instructions	E:s
 270	D	s367R09/7	arrivé	arrivé	E:e
 270	D	s367R10/2	donné	donné	E:e
 270	D	s367R11/1	Jabłonowski	Jabłonowski	O
 270	D	s367R11/8	instruction	instruction	O
 270	D	s367R13/8	autres	autres	E:s
+270	D	s368L02/14	observé	observé	E:e	added 4 Dec 2026, second audit of PR #1237
 270	D	s368L04/9	résolution	résolution	O
 270	D	s368L05/8	derniers	derniers	E:s
 270	D	s368L05/9	ordres	ordres	E:s
@@ -531,6 +555,7 @@
 272	D	s371R15/4	toutes	toutes	E:es
 272	D	s371R16/1	parvenues	parvenues	O
 272	D	s372L01/12	premières	premières	O
+272	D	s372L02/2	données	données	O	added 4 Dec 2026, second audit of PR #1237
 272	D	s372L02/13	Princes	Princes	O
 272	D	s372L04/11	Princes	Princes	E:s
 272	D	s372L05/6	autres	autres	E:s
@@ -540,6 +565,7 @@
 272	D	s372L08/13	témoignages	témoignages	E:s
 272	D	s372L09/13	Anspach,	Anspach	O
 272	D	s372L11/15	pris	pris	O
+272	D	s372L14/7	sera	sera	E:a	added 4 Dec 2026, second audit of PR #1237
 272	D	s372L16/2	propositions	propositions	E:s
 272	D	s372R01/11	toute	toute	E:e
 272	D	s372R01/12	apparence,	apparence	O
@@ -606,6 +632,8 @@
 273	D	s374R12/8	personnes	personnes	E:s
 273	D	s374R14/3	Russe	Russe	E:e
 273	G	s373R11/2	3183=-f
+273	D	s374L06/9	confirmé	confirmé	E:e	added 4 Dec 2026, second audit of PR #1237
+273	D	s374L17/9	expédiées	expédiées	O	added 4 Dec 2026, second audit of PR #1237
 274	D	s375R01/8	Prussiennes	Prussiennes	E:s
 274	D	s375R01/11	s'établir	établir	O
 274	D	s375R02/3	cessé,	cessé	E:e
@@ -617,6 +645,7 @@
 274	D	s375R06/14	nouvelles	nouvelles	E:s
 274	D	s375R07/13	Möllendorf	Möllendorf	O
 274	D	s375R09/2	partir	partir	E:r
+274	D	s375R10/14	l'entrée	entrée	E:e	added 4 Dec 2026, second audit of PR #1237
 274	D	s375R11/16	crois	crois	E:s
 274	D	s375R13/1	souvent	souvent	E:t
 274	D	s375R13/5	actuellement	actuellement	E:lement
@@ -635,6 +664,7 @@
 274	D	s376L10/6	prétend	prétend	E:d
 274	D	s376L10/13	supposé	supposé	E:e
 274	D	s376L14/16	dernière	dernière	E:e
+274	D	s376L15/11	réfère	réfère	E:e	added 4 Dec 2026, second audit of PR #1237
 274	D	s376L17/3	Zabłocki.	Zabłocki	O
 274	D	s376L18/10	j'apprends	apprends	E:s
 274	D	s376R02/6	mêmes	mêmes	E:s
@@ -680,6 +710,7 @@
 279	D	s380L19/19	Jabłonowski	Jabłonowski	O
 279	D	s380R03/17	jours	jours	E:s
 279	G	s379R12/6	3017=-er
+279	D	s380L19/15	conserve	conserve	E:e	added 4 Dec 2026, second audit of PR #1237
 280	D	s381R03/15	ordres	ordres	E:s
 280	D	s381R04/16	circonstance	circonstance	O
 280	D	s381R07/10	Princes	Princes	E:s
@@ -727,6 +758,7 @@
 288	D	s391R02/9	neveu	neveu	O
 288	D	s391R02/13	Alexandre;	Alexandre	O
 288	D	s391R06/17	déterminé	déterminé	O
+288	D	s391R10/10	journées	journées	O	added 4 Dec 2026, second audit of PR #1237
 288	D	s391R11/12	attribue	attribue	O
 288	D	s391R12/1	résolution	résolution	O
 288	D	s391R15/4	affaires	affaires	E:s
@@ -799,9 +831,11 @@
 294	D	s403R07/11	ordres.	ordres	E:s
 294	D	s403R09/11	lesquelles	lesquelles	E:s
 294	D	s403R12/9	rues	rues	O
+294	D	s403R13/8	imprimées	imprimées	O	added 4 Dec 2026, second audit of PR #1237
 294	D	s403R14/12	remplis	remplis	O
 294	D	s403R14/18	propres	propres	E:s
 294	D	s403R15/9	combustion,	combustion	O
+294	D	s403R15/14	dirigées	dirigées	O	added 4 Dec 2026, second audit of PR #1237
 294	D	s403R17/4	dissipations	dissipations	E:s
 294	D	s403R17/8	immenses,	immenses	O
 294	D	s403R21/4	tout	tout	O
@@ -827,6 +861,7 @@
 296	D	s406R07/16	dernière,	dernière	E:e
 296	G	s405R04/10	3000=-é
 296	G	s405R05/4	1440=-te-
+296	D	s406L16/8	armées	armées	O	added 4 Dec 2026, second audit of PR #1237
 296	G	s406L17/7	1551=-u-
 296	G	s406L22/10	2737=-du
 297	D	s407R01/11	rapports	rapports	O
@@ -834,6 +869,8 @@
 297	D	s407R07/2	derniers	derniers	O
 297	D	s407R07/6	ordres	ordres	E:s
 297	D	s407R09/14	décidément,	décidément	O
+297	D	s407R10/8	affaires	affaires	E:s	added 4 Dec 2026, second audit of PR #1237
+297	D	s407R10/10	compliquées,	compliquées	O	added 4 Dec 2026, second audit of PR #1237
 297	D	s407R10/15	lesquelles	lesquelles	E:s
 297	D	s407R13/16	ordres	ordres	E:s
 297	D	none	dans	dans	E:dans
